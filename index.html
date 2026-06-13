@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Panchadi — Soil &amp; Remote Sensing Researcher</title>
+<meta name="description" content="Portfolio of Abhishek Panchadi, PhD researcher at Mississippi State University working on hyperspectral remote sensing and soil carbon monitoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="spectral-bar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top">AP</a>
+    <nav class="nav">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#honors">Honors</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">350–2500 nm · Vis–NIR–SWIR</p>
+        <h1>Abhishek Panchadi</h1>
+        <p class="hero-role">PhD Researcher, Plant &amp; Soil Sciences<br>Mississippi State University</p>
+        <p class="hero-desc">
+          I work at the intersection of hyperspectral remote sensing, soil science,
+          and machine learning &mdash; building operational frameworks to map and
+          monitor soil organic carbon across agricultural landscapes, from satellite
+          imagery down to a single spectral reading in a field.
+        </p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="mailto:ap2881@msstate.edu">ap2881@msstate.edu</a>
+        </div>
+      </div>
+      <div class="hero-aside" aria-hidden="true">
+        <div class="wavelength-card">
+          <div class="wl-row"><span>Visible</span><span class="wl-val">400&ndash;700 nm</span></div>
+          <div class="wl-row"><span>Near-Infrared</span><span class="wl-val">700&ndash;1400 nm</span></div>
+          <div class="wl-row"><span>Shortwave IR</span><span class="wl-val">1400&ndash;2500 nm</span></div>
+          <div class="wl-note">ASD FieldSpec 4 Pro Hi-Res &middot; EnMAP hyperspectral imagery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- RESEARCH FOCUS -->
+  <section id="research" class="section">
+    <div class="wrap">
+      <p class="section-label">Research Focus</p>
+      <h2 class="section-title">Mapping soil carbon from the field to orbit</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Hyperspectral Soil Carbon Mapping</h3>
+          <p>Developing an operational framework for satellite-based soil carbon mapping across Mississippi agricultural lands using EnMAP hyperspectral imagery, with preliminary R&sup2; &gt; 0.6 in the visible and shortwave infrared regions.</p>
+        </article>
+        <article class="card">
+          <h3>Spectral Index Development</h3>
+          <p>Synthesizing literature-derived hyperspectral indices and identifying unexplored spectral regions for novel soil carbon indices, using the RaCA Vis-NIR spectral database.</p>
+        </article>
+        <article class="card">
+          <h3>Spectral Reconstruction &amp; Unmixing</h3>
+          <p>Implementing physically meaningful spectral unmixing and reconstruction techniques to bridge data gaps between multispectral and hyperspectral observations.</p>
+        </article>
+        <article class="card">
+          <h3>Geospatial Embeddings &amp; Modeling</h3>
+          <p>Applying deep geospatial embeddings and process-based ecosystem modeling (DayCent, DSSAT) to soil&ndash;plant&ndash;atmosphere systems and regional carbon stock estimation.</p>
+        </article>
+      </div>
+      <p class="dissertation">
+        <span class="label-tag">Dissertation</span>
+        &ldquo;A Multi-Scale Geospatial Soil Carbon Framework for Crop Lands of the Delta Region in Mississippi&rdquo;
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="wrap">
+      <p class="section-label">Experience</p>
+      <h2 class="section-title">Research timeline</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">2024 &ndash; Present</div>
+          <div class="timeline-content">
+            <h3>Graduate Research Assistant</h3>
+            <p class="timeline-sub">Mississippi State University &middot; Dept. of Plant and Soil Sciences &middot; Advisor: Dr. Prakash Kumar Jha</p>
+            <ul>
+              <li>Building an operational satellite-based soil carbon mapping framework using EnMAP hyperspectral imagery</li>
+              <li>Integrating landscape-level environmental covariates with hyperspectral data for regional carbon stock estimation</li>
+              <li>Contributing to a carbon monitoring dashboard for agricultural and environmental decision support</li>
+              <li>Mentoring high school and undergraduate researchers in remote sensing and lab spectroscopy</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2021 &ndash; 2023</div>
+          <div class="timeline-content">
+            <h3>Graduate Researcher</h3>
+            <p class="timeline-sub">Banaras Hindu University &middot; Dept. of Soil Science &amp; Agricultural Chemistry &middot; Advisors: Dr. Pramod K. Sharma, Dr. Prashant K. Srivastava</p>
+            <ul>
+              <li>Led a soil organic carbon assessment using field Vis-NIR-SWIR spectroscopy across cropping and non-cropping systems</li>
+              <li>Developed an interpretable ML ensemble (Random Forest, SVM, RVM, Decision Trees, ANN) for SOC prediction</li>
+              <li>Manuscript on this work currently under peer review in <em>Soil Security</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2020 &ndash; 2021</div>
+          <div class="timeline-content">
+            <h3>Field Research Programs, India</h3>
+            <p class="timeline-sub">RAWEP, Experiential Learning Program, Vikasa NRM</p>
+            <ul>
+              <li>Conducted an agricultural survey of 25 farm households and organized farmer&ndash;scientist knowledge exchanges (RAWEP)</li>
+              <li>Managed millet cultivation from establishment through harvest and developed value-added millet products</li>
+              <li>Supported seed production using Modified System of Rice Intensification (MSRI) techniques</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="education-block">
+        <h3 class="education-heading">Education</h3>
+        <div class="card-grid">
+          <article class="card card-edu">
+            <h4>PhD, Plant &amp; Soil Sciences</h4>
+            <p class="timeline-sub">Mississippi State University &middot; 2024 &ndash; Expected 2028 &middot; CGPA 4.0</p>
+          </article>
+          <article class="card card-edu">
+            <h4>MSc, Soil Science &amp; Agricultural Chemistry</h4>
+            <p class="timeline-sub">Banaras Hindu University &middot; 2021 &ndash; 2023 &middot; OGPA 8.54/10 &middot; PG Diploma in Spectroscopy</p>
+          </article>
+          <article class="card card-edu">
+            <h4>BSc (Hons), Agriculture</h4>
+            <p class="timeline-sub">Acharya N.G. Ranga Agricultural University &middot; 2017 &ndash; 2021 &middot; OGPA 8.84/10</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="section">
+    <div class="wrap">
+      <p class="section-label">Publications</p>
+      <h2 class="section-title">Selected work</h2>
+
+      <ul class="pub-list">
+        <li>Panchadi, A., Bastakoti, B., Raghava, P., &amp; Jha, P. K. (2024). Digital Twins: A Next-Gen Solution for Agricultural Sustainability. <em>CSA News</em>, 69(9), 32&ndash;36.</li>
+        <li>Nithinkumar, K., Panchadi, A., Bagrecha, S., Jena, T., &amp; Kumari, M. (2025). Precision Farming for Food Security and Agricultural Land Restoration. In <em>Ecological Solutions to Agricultural Land Degradation</em> (pp. 341&ndash;371). Springer Nature Singapore.</li>
+        <li>Sharma, P. K., Tripathi, S., &amp; Panchadi, A. (2023). Distribution of Sulphur in India. In <em>Current Research in Soil Fertility</em>, Vol. 9 (pp. 13&ndash;31). Akinik Publications.</li>
+        <li>Panchadi, A., Nayak, A., Deepali, Kumar, S., &amp; Raju, B. E. N. V. V. D. N. (2022). Biodegradation of Organic Matter. In <em>Emerging Trends in Agriculture Sciences</em>, Vol. 9 (pp. 35&ndash;45). Integrated Publications.</li>
+      </ul>
+
+      <h3 class="sub-heading">Manuscripts under review</h3>
+      <ul class="pub-list pub-list-secondary">
+        <li>Panchadi, A., Sharma, P. K., Srivastava, P. K., &amp; Singh, P. Interpretable Machine Learning with Sensitivity Analysis for Soil Organic Carbon Prediction Using Hyperspectral Data. <em>Soil Security</em> (under revision).</li>
+        <li>Bastakoti, B., Panchadi, A., Singh, P., &amp; Jha, P. K. (2026). A systematic review of remote sensing and modeling techniques for monitoring land use land cover change and soil carbon dynamics. <em>Ecological Frontiers</em>.</li>
+        <li>Malaker, T., Huang, Y., Jha, P. K., Meng, Q., Bastakoti, B., &amp; Panchadi, A. (2026). Time series analysis and forecasting of temperature: A bibliometric study on agriculture. <em>Frontiers in Sustainable Food Systems</em>.</li>
+      </ul>
+
+      <h3 class="sub-heading">Conference presentations</h3>
+      <ul class="pub-list pub-list-secondary">
+        <li>Estimation of Soil Organic Carbon Using Hyperspectral Indices Obtained from Proximally Sensed Data and Prediction Using Machine Learning Models &mdash; ASA-CSSA-SSSA Annual Meeting, San Antonio, 2024 (oral).</li>
+        <li>Soil Organic Carbon Estimation from Space: Assessing Novel Hyperspectral Indices Integrated with Landscape-Level Covariates &mdash; CANVAS 2025 <span class="award-chip">3rd Place</span></li>
+        <li>Can Deep Geospatial Embeddings be Used for High-Resolution Soil Organic Carbon Retrieval in Agricultural Fields? &mdash; Mississippi Academy of Sciences, 2026 (oral).</li>
+        <li>Evaluation of Soil Organic Carbon Mapping Through Spectral Reconstruction &mdash; Mississippi Academy of Sciences, 2026 (oral).</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- HONORS -->
+  <section id="honors" class="section">
+    <div class="wrap">
+      <p class="section-label">Honors &amp; Awards</p>
+      <h2 class="section-title">Recognition</h2>
+      <div class="honors-grid">
+        <div class="honor"><span class="honor-year">2025</span><span>3rd Place, Airborne &amp; Satellite Remote Sensing Student Competition &mdash; CANVAS, ASA-CSSA-SSSA</span></div>
+        <div class="honor"><span class="honor-year">2024</span><span>Graduate Professional Development Award &mdash; Mississippi State University</span></div>
+        <div class="honor"><span class="honor-year">2023</span><span>UGC-India Junior Research Fellowship (JRF)</span></div>
+        <div class="honor"><span class="honor-year">2023</span><span>ICAR-NET Qualified &mdash; Assistant Professorship in Soil Science</span></div>
+        <div class="honor"><span class="honor-year">2023</span><span>GATE Qualified &mdash; Life Sciences (XL)</span></div>
+        <div class="honor"><span class="honor-year">2023</span><span>1st Place, ideaEXCHANGE Competition &mdash; BHU Grand Challenges in Earth System Sciences</span></div>
+        <div class="honor"><span class="honor-year">2022</span><span>2nd Place, Soil BHU Hackathon &mdash; BHU &amp; Coromandel International</span></div>
+        <div class="honor"><span class="honor-year">2022</span><span>Runner-Up, Poster Presentations &mdash; Earth Day &amp; World Soil Day Events</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="wrap">
+      <p class="section-label">Technical Expertise</p>
+      <h2 class="section-title">Tools &amp; methods</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Remote Sensing &amp; GIS</h3>
+          <p>EnMAP hyperspectral imagery &middot; ASD FieldSpec 4 Pro Hi-Res (350&ndash;2500 nm) &middot; ArcGIS &middot; QGIS &middot; Google Earth Engine &middot; Geostatistics &amp; kriging</p>
+        </div>
+        <div class="skill-group">
+          <h3>Programming &amp; Data Science</h3>
+          <p><span class="mono">R</span>: caret, randomForest, e1071, nnet, ggplot2 &middot; <span class="mono">Python</span>: NumPy, Pandas, Scikit-learn, PyTorch, Rasterio, GDAL, GeoPandas, torchgeo</p>
+        </div>
+        <div class="skill-group">
+          <h3>Machine Learning</h3>
+          <p>Random Forest, SVM, RVM, Decision Trees, ANN &middot; k-fold cross-validation &middot; PCA &amp; PLSR &middot; sensitivity &amp; uncertainty analysis</p>
+        </div>
+        <div class="skill-group">
+          <h3>Field &amp; Lab Instrumentation</h3>
+          <p>UV-Vis spectrophotometry &middot; Atomic Absorption Spectroscopy &middot; Differential GPS (Trimble) &middot; eddy covariance flux towers &middot; SPAD, Dualex, LAI meters</p>
+        </div>
+        <div class="skill-group">
+          <h3>Process-Based Modeling</h3>
+          <p>DayCent &middot; DSSAT &middot; spectral unmixing &amp; reconstruction algorithms &middot; carbon monitoring dashboards</p>
+        </div>
+        <div class="skill-group">
+          <h3>Affiliations</h3>
+          <p>American Society of Agronomy &middot; Crop Science Society of America &middot; Soil Science Society of America &middot; Indian Society of Soil Science</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-contact">
+    <div class="wrap">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">Let's talk soil, satellites, and spectra</h2>
+      <p class="contact-desc">
+        Open to collaborations, mentoring opportunities, and conversations about
+        remote sensing, soil carbon, and agricultural sustainability.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:ap2881@msstate.edu">ap2881@msstate.edu</a>
+        <a href="mailto:abhishekpanchadi@gmail.com">abhishekpanchadi@gmail.com</a>
+        <a href="https://www.linkedin.com/in/abhishekpanchadi" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="location">Starkville, MS, USA</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Abhishek Panchadi. Built with care.</p>
+  </div>
+</footer>
+
+</body>
+</html>
